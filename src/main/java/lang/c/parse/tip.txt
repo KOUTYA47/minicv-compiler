@@ -1,0 +1,6 @@
+i_a -> そのまま
+ip_a -> そのまま
+ia_a -> 後ろにarrayが必要 T_int_array ia_a[123] -> T_int 
+ipa_a -> 後ろにarrayが必要 T_pint_array ipa_a[123] -> T_pint
+&ia_f[3] -> T_pint
+ia_,ipa_は添え字Arrayがないとだめ

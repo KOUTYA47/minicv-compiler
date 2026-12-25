@@ -1,0 +1,9 @@
+target/
+*.class
+*.s
+*.bin
+!src/main/resources/**/*.s
+.idea/
+.vscode/
+*.iml
+.DS_Store
